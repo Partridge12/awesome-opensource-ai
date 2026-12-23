@@ -1688,6 +1688,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Awesome AI Agents](https://github.com/ianwieds/awesome-ai-agents) - Curated list of AI agent frameworks, coding agents, browser agents, tools, platforms and research. ![GitHub stars](https://img.shields.io/github/stars/ianwieds/awesome-ai-agents?style=social)
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Continuously verified dataset of free-tier and trial-credit LLM API offers from 60+ providers, each entry dated and sourced, with a no-auth JSON API, CSV and llms.txt. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
 - [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English and Chinese) deep-reading notes for 131 AI papers across five eras, covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives. CC BY-NC 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zhaoyang97/awesome-papers?style=social)
+- [Best MCP Servers](https://github.com/bestmcpservers/best-mcp-servers) - Open-source curated directory of 257+ Model Context Protocol (MCP) servers organized by category, with a searchable 4,900+ server web catalog at [bestmcpservers.ai](https://bestmcpservers.ai). CC0-1.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/bestmcpservers/best-mcp-servers?style=social)
 
 ---
 
